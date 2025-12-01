@@ -1,0 +1,50 @@
+DEVQUIZ - Como Rodar Localmente
+====================================
+
+OPCAO 1 - Clique Duplo (MAIS FACIL)
+-----------------------------------
+1. Abra a pasta do projeto
+2. Procure por: RUN_LOCALLY.bat
+3. Clique duplo no arquivo
+4. Tudo sera iniciado automaticamente!
+
+OPCAO 2 - PowerShell
+-------------------
+1. Abra PowerShell na pasta do projeto
+2. Execute: .\RUN_LOCALLY.ps1
+3. Tudo sera iniciado automaticamente!
+
+REQUISITOS
+----------
+- Python 3.10+ (https://www.python.org/)
+- Node.js LTS (https://nodejs.org/)
+
+O QUE ACONTECE
+--------------
+O script fara automaticamente:
+✓ Criar virtualenv Python
+✓ Instalar dependencias (pip install)
+✓ Aplicar migrations Django
+✓ Iniciar backend em http://localhost:8000
+✓ Instalar dependencias npm
+✓ Compilar React/Vite
+✓ Iniciar frontend em http://localhost:5173
+✓ Abrir navegador automaticamente
+
+PORTAS
+------
+Frontend: http://localhost:5173
+Backend:  http://localhost:8000
+
+PARA PARAR
+----------
+Feche as janelas do Python e Node que abrirem,
+ou use: Get-Process python,node | Stop-Process -Force
+
+DOCUMENTACAO
+------------
+- COMO_RODAR_LOCALMENTE.md - Instrucoes detalhadas
+- BUGFIX_LOG.md - Correções implementadas
+- SETUP_RUN_PROJECT.md - Setup completo
+
+Aproveite! :)
